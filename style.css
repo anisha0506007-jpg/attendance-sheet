@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background-image: url('https://images.pexels.com/photos/1103970/pexels-photo-1103970.jpeg?cs=srgb&dl=pexels-jplenio-1103970.jpg&fm=jpg');
+  background-size: cover;       
+  background-repeat: no-repeat;  
+  background-position: center;   
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 350px;
+    backdrop-filter: blur(10px);
+}
+
+.inner-part {
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    background-color: transparent;
+
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.inner-part input[type="email"],
+.inner-part input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 5px;
+    border: none;
+    border-bottom: 2px solid;
+    outline: none;
+    transition: 0.3s;
+    background-color: transparent;
+
+}
+
+
+.inner-part p {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.inner-part input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #f1efe8, #cfd8d6, #6f8f9b);
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
